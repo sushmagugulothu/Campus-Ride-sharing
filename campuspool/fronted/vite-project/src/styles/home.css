@@ -1,0 +1,22 @@
+.home-container {
+  padding: 30px;
+  background: #f4f9ff;
+  min-height: 100vh;
+}
+
+.page-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.rides-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.no-rides {
+  color: gray;
+  font-size: 18px;
+}
